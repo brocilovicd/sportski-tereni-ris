@@ -1,0 +1,28 @@
+/* Selektor po ELEMENTU: vazi za svaki takav element na stranici */
+body {
+	background-color: #f1f7f2;
+}
+
+h1 {
+	color: #14532d;
+	text-align: center;
+	margin-top: 30px;
+}
+
+h3 {
+	margin-top: 30px;
+}
+
+/* Selektor po KLASI (tacka): vazi za sve elemente sa class="podnaslov" */
+.podnaslov {
+	font-size: 20px;
+	text-align: center;
+}
+
+/* Selektor po ID-ju (taraba): vazi za jedan element sa tim id-jem.
+   Uz razmak: svi th koji se nalaze UNUTAR te tabele.
+   Zarez spaja vise selektora sa istim pravilima */
+#tabela-terena th, #tabela-cenovnik th {
+	background-color: #14532d;
+	color: white;
+}

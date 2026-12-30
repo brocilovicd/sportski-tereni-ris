@@ -1,0 +1,11 @@
+# lozinka za bazu
+lozinka.properties
+
+# prevedeni fajlovi, Maven ih pravi sam
+target/
+
+# podesavanja Eclipse-a
+.classpath
+.project
+.settings/
+.metadata/
